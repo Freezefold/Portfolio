@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Guessing Game</h1>
+      <p id="range">Guess a number between 1 and 100</p>
+      <input type="number" id="guess">
+      <div class="diff">
+        <label>minimum</label>
+        <input type="number" value="1" id="min" min="1" max="999">
+        <label>maximum</label>
+        <input type="number" value="1000" id="max" min="2" max="1000">
+        <label>Guesses</label>
+        <input type="number" value="10" id="attempts">
+      </div>
+      <button onclick="checkGuess()">Submit Guess</button>
+      <button onclick="restart()">Restart</button>
+      <p id="feedback"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
