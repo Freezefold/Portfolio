@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Unit Calculator</h1>
+    <select id="unit">
+      <optgroup label="Distance">
+        <option value="milesToKm">Miles to Kilometers</option>
+        <option value="kmToMiles">Kilometers to Miles</option>
+      </optgroup>
+      <optgroup label="Temperature">
+        <option value="celToFah">Celcius to Fahrenheit</option>
+        <option value="fahToCel">Fahrenheit to Celcius</option>
+      </optgroup></select
+    ><br />
+    <button onclick="convert()">Convert</button><br />
+    <input type="number" placeholder="Enter number..." id="userInput" />
+    <p>Result: <span id="resultElement">0</span></p>
+    <script src="script.js"></script>
+  </body>
+</html>

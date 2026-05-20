@@ -1,0 +1,35 @@
+body {
+  background-color: grey;
+  padding: 20px;
+}
+h1 {
+  padding: 20px;
+  background-color: lightgray;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+}
+p {
+  background-color: black;
+  color: lightgray;
+  border-radius: 5px;
+  width: 200px;
+  height: 20px;
+  padding: 20px;
+  display: flex;
+  flex: auto;
+  justify-content: center;
+  justify-self: center;
+}
+select {
+  display: flex;
+  justify-self: center;
+}
+button {
+  display: flex;
+  justify-self: center;
+}
+input {
+  display: flex;
+  justify-self: center;
+}
